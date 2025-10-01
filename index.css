@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #2E382E;
+}
+.container-fluid{
+    background-color: #50C9CE;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    padding: 20px;
+    margin: 25px;
+    margin-top: 100px;
+    color: #2E382E;
+    border: 2px solid #2E382E;
+    border-radius: 10px;
+}
+h3{
+    font-size: larger;
+    margin: 10px;
+    padding: 10px;
+}
+input{
+    width: 80%;
+    padding: 10px;
+    border-radius: 1000px;
+    outline: none;
+}
+#btn{
+    padding: 5px;
+    border: 2px solid grey;
+    margin-top: 20px;
+    border-radius: 1000px;
+    cursor: pointer;
+    font-weight: 120px ;
+    font-size: 15px;
+    padding: 10px;
+    border: 2px solid black;
+}
